@@ -1,24 +1,27 @@
-# Salut, je suis Donia Fioklou 👋
+# Salut, je suis Donia Fioklou 
 
-Développeur fullstack en reconversion vers la **data engineering**.
+Développeur fullstack spécialisé **Data & IA** : data engineering, data analysis et machine learning.
 
-J’aime concevoir des solutions fiables, de la collecte à la mise à disposition des données, avec une vraie attention portée à la qualité, à la robustesse et à l’usage produit.
+J'aime concevoir des solutions fiables, de la collecte des données à leur valorisation, avec une vraie attention portée à la qualité, à la robustesse et à l'usage produit.
 
 ## Stack
 
 |  |  |
 |---|---|
-| **Langages** | Python, SQL, JavaScript |
-| **Data** | PostgreSQL, SQL Server, MySQL, Pandas, ETL, qualité des données, Airflow |
+| **Langages** | Python, SQL, R, JavaScript |
+| **Data Engineering** | PostgreSQL, SQL Server, MySQL, Elasticsearch, Pandas, ETL, Airflow, qualité des données |
+| **Data Analysis & BI** | Power BI, Looker Studio, Streamlit, Chart.js |
+| **Machine Learning & IA** | Scikit-Learn, API Gemini |
+| **Backend / Fullstack** | Django REST Framework, Flask, React, Next.js |
 | **Outils** | Docker, Git, GitHub/GitLab |
-| **Backend / Fullstack** | Django REST Framework, Flask, développement fullstack |
 
 ## À propos de moi
 
-- Je viens d’un **background de développeur fullstack**.
-- Je me dirige aujourd’hui vers la **data engineering**.
-- J’aime construire des **pipelines de données solides**, des workflows clairs et des systèmes pensés pour la production.
-- Je cherche à monter en compétence sur les sujets **data platform**, **data pipelines** et **traitement de données**.
+- Je viens d'un **background de développeur fullstack**, ce qui me permet de construire des solutions de bout en bout.
+- Je travaille sur toute la chaîne de valeur de la donnée : **collecte, transformation, analyse, visualisation et modélisation**.
+- J'aime construire des **pipelines de données solides**, des **tableaux de bord clairs** et des **modèles utiles** au quotidien.
+- Je développe aussi des applications qui intègrent l'IA.
+- Je cherche à monter en compétence sur les sujets **data platform**, **analytics** et **machine learning**.
 
 ## Me contacter
 
