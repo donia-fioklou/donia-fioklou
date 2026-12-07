@@ -27,3 +27,4 @@ J'aime concevoir des solutions fiables, de la collecte des données à leur valo
 
 - LinkedIn : [linkedin.com/in/donia-fioklou](https://www.linkedin.com/in/donia-fioklou)
 - Email : fiokloudonia@gmail.com
+- Téléphone : +33 7 75 69 89 26
