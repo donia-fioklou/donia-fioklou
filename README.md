@@ -9,7 +9,7 @@ J'aime concevoir des solutions fiables, de la collecte des données à leur valo
 |  |  |
 |---|---|
 | **Langages** | Python, SQL, R, JavaScript |
-| **Data Engineering** | PostgreSQL, SQL Server, MySQL, Elasticsearch, Pandas, ETL, Airflow, qualité des données |
+| **Data Engineering** | PostgreSQL, SQL Server, MySQL, Elasticsearch, Pandas, ETL, Airflow, DBT, qualité des données |
 | **Data Analysis & BI** | Power BI, Looker Studio, Streamlit, Chart.js |
 | **Machine Learning & IA** | Scikit-Learn, API Gemini |
 | **Backend / Fullstack** | Django REST Framework, Flask, React, Next.js |
