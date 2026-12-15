@@ -1,6 +1,6 @@
 # Salut, je suis Donia Fioklou 
 
-Développeur fullstack spécialisé **Data & IA** : data engineering, data analysis et machine learning.
+Etudiant en **Data & IA** : data engineering, data analysis et machine learning.
 
 J'aime concevoir des solutions fiables, de la collecte des données à leur valorisation, avec une vraie attention portée à la qualité, à la robustesse et à l'usage produit.
 
